@@ -1,0 +1,6 @@
+# Optional local GPU LLM & standalone CUDA pip wheels (only needed if running Qwen2.5 locally)
+torch>=2.5.0
+transformers>=4.45.0
+accelerate>=0.34.0
+nvidia-cublas-cu12
+nvidia-cudnn-cu12

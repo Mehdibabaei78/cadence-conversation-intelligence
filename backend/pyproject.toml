@@ -1,0 +1,10 @@
+[project]
+name = "cadence-conversation-intelligence"
+version = "1.0.0"
+description = "End-to-end Conversation Intelligence platform built on the AMI Meeting Corpus"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+pythonpath = ["."]
